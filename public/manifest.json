@@ -1,0 +1,24 @@
+{
+  "name": "Control de Cubetas - Don Cipriano",
+  "short_name": "Cubetas DC",
+  "description": "Control de bandejas y pagos semanales",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#3D1C00",
+  "theme_color": "#3D1C00",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/img/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
